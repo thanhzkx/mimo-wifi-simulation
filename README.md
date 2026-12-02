@@ -47,14 +47,6 @@ The project evaluates bit error rate (BER) under different signal-to-noise ratio
 
 ![Spatial Multiplexing](assets/images/multiplexing-ber.png)
 
-### Adaptive MIMO
-
-![Adaptive MIMO](assets/images/adaptive-ber.png)
-
-### Performance Comparison
-
-![BER Comparison](assets/images/ber-comparison.png)
-
 ## Simulation Models
 
 | Model | Configuration | Detection |
